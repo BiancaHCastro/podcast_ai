@@ -1,6 +1,6 @@
 # Podcast
 
-![capa - game style.jpeg](assets/capa - game style.jpeg)
+![capa - game style.jpeg](https://github.com/BiancaHCastro/podcast_ai/blob/main/assets/capagame%20style.jpeg)
 
 ## **Projeto Podcast Gerado por I.A.s**
 
