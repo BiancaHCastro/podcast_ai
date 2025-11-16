@@ -1,6 +1,6 @@
 # Podcast
 
-![capa - game style.jpeg](capa_-_game_style.jpeg)
+![capa - game style.jpeg](assets/capa - game style.jpeg)
 
 ## **Projeto Podcast Gerado por I.A.s**
 
